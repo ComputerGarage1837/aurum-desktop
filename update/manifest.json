@@ -1,6 +1,6 @@
 {
-    "Version":  "1.1.4",
-    "Notes":  "Clock in the bottom bar; Check for updates is always on the Need Help? screen",
-    "AppSha256":  "e7b8d82903002a87e8cca8b2366f98ba09e01a41c6d00492920a57279789cb33",
+    "Version":  "1.1.5",
+    "Notes":  "Tidier Need Help button",
+    "AppSha256":  "3cbe8eaacb0fb4b70afb97cb7ff6bf71af72db29065ad51f8a3445916d5d5aff",
     "Released":  "2026-12-23"
 }
