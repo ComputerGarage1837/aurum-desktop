@@ -1,6 +1,6 @@
 {
-    "Version":  "1.1.2",
-    "Notes":  "Finds all installed programs; fixed Turn off, Restart and Sleep",
-    "AppSha256":  "c3a3db97a0e6bb0b0caddce349b669a3b6da6e7f65ed4495328a40f9ef34918d",
-    "Released":  "2026-11-25"
+    "Version":  "1.1.3",
+    "Notes":  "Fixes shaking windows, thinner bottom bar, built-in Wi-Fi screen, volume buttons, much faster",
+    "AppSha256":  "0cdba29485f59c382df5d8bd21a1eb104dbe2ffaa39d583361de7bd9a3f37944",
+    "Released":  "2026-12-23"
 }
